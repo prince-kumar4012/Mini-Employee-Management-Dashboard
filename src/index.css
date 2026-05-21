@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* DARK MODE */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* GLOBAL */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.dashboard-bg {
+  background: #f4f6fb;
+}
+
+.dark .dashboard-bg {
+  background: #020617;
+}
+
+/* NAVBAR */
+
+.navbar-bg {
+  background: white;
+  color: black;
+}
+
+.dark .navbar-bg {
+  background: #0f172a;
+  color: white;
+}
+
+/* SIDEBAR */
+
+.sidebar-bg {
+  background: white;
+  color: black;
+}
+
+.dark .sidebar-bg {
+  background: #0f172a;
+  color: white;
+}
+
+/* CARD + TABLE + MODAL */
+
+.card-bg,
+.table-bg,
+.modal-bg {
+  background: white;
+  color: black;
+}
+
+.dark .card-bg,
+.dark .table-bg,
+.dark .modal-bg {
+  background: #0f172a;
+  color: white;
+}
+
+/* TEXT */
+
+.text-main {
+  color: #111827;
+}
+
+.dark .text-main {
+  color: white;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+.dark .text-muted {
+  color: #94a3b8;
+}
+
+/* INPUT */
+
+.dark input,
+.dark select,
+.dark textarea {
+  background: #1e293b;
+  color: white;
+  border-color: #334155;
+}
+
+/* TABLE */
+
+.dark table {
+  color: white;
+}
+
+.dark th {
+  color: #cbd5e1;
+}
+
+.dark td {
+  color: #f8fafc;
+}
+
+.dark tr {
+  border-color: #1e293b;
+}
+
+/* BUTTON */
+
+.btn-secondary {
+  background: #f3f4f6;
+}
+
+.dark .btn-secondary {
+  background: #1e293b;
+  color: white;
+}
+
+/* HOVER */
+
+.hover-row:hover {
+  background: #f9fafb;
+}
+
+.dark .hover-row:hover {
+  background: #1e293b;
+}
